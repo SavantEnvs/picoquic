@@ -1,0 +1,9 @@
+project: savantenvs/picoquic
+target: fuzz_qmux
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_qmux/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_qmux
+    libfuzzer: true
+    timeout: 30
